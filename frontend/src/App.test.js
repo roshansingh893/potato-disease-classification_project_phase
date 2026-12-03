@@ -1,8 +1,8 @@
-import { render, screen } from '@testing-library/react';
+import React from 'react';
+import ReactDOMServer from 'react-dom/server';
 import App from './App';
 
-test('renders learn react link', () => {
-  render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+test('renders KisanAI App without crashing', () => {
+  const html = ReactDOMServer.renderToString(<App />);
+  expect(html).toContain('KisanAI');
 });
