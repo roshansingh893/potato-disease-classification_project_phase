@@ -281,5 +281,5 @@ npm test -- --watchAll=false
 
 ## 👨‍💻 Author
 
-**Roshan Kumar Singh**  
+**Magraj & Roshan Kumar Singh**  
 Full-Stack Machine Learning, Explainable AI & Precision Agriculture Engineering
